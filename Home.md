@@ -16,7 +16,7 @@ Commands | Input, Output and Return
 `#trivia` | Sends a random trivia question. Then sends the answer, but behind a spoiler. Both the question and answer are obtained through the [open trivia database](https://opentdb.com/) API. Takes no arguments.
 ## bonfire in Action
 ___
-#### help
+#### #help
 ![#help](https://i.imgur.com/w878FWf.png)
 #### #wyr
 ![voting with #wyr](https://i.imgur.com/Hx855xt.png)
