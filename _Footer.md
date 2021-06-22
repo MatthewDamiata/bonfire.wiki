@@ -1,1 +1,1 @@
-[http://www.bonfire.42web.io/](http://www.bonfire.42web.io/)
+[https://bonfirebot.000webhostapp.com/](https://bonfirebot.000webhostapp.com/)
